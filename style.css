@@ -1,0 +1,12 @@
+body {
+    background-color: #121212 !important;
+}
+
+#counter-display {
+    transition: transform 0.1s ease-in-out;
+}
+
+/* Visually indicating when the limit is reached without disabling */
+.limit-reached {
+    color: #ffc107 !important; /* Gold color at 10 */
+}
